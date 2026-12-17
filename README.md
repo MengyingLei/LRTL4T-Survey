@@ -67,7 +67,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | Paper | Venue | Year | Code |
 | -------- | :--------: | -------- | :--------: |
 | [Accurate Recovery of Internet Traffic Data Under Variable Rate Measurements](https://doi.org/10.1109/TNET.2018.2819504) | IEEE/ACM Transactions on Networking | 2018 | |
-| [A Fused CP Factorization Method for Incomplete Tensors](https://doi.org/10.1109/TNNLS.2018.2851612) | IEEE TNNLS | 2018 | |
+| [A Fused CP Factorization Method for Incomplete Tensors](https://doi.org/10.1109/TNNLS.2018.2851612) | IEEE TNNLS | 2019 | |
 | [Revealing heterogeneous spatiotemporal traffic flow patterns of urban road network via tensor decomposition-based clustering approach](https://doi.org/10.1016/j.physa.2019.03.053) | Physica A: Statistical Mechanics and its Applications | 2019 | |
 | [Learning Spatiotemporal Latent Factors of Traffic via Regularized Tensor Factorization: Imputing Missing Values and Forecasting](https://doi.org/10.1109/TKDE.2019.2954868) | IEEE TKDE | 2019 | |
 | [Embedding Traffic Network Characteristics Using Tensor for Improved Traffic Prediction](https://doi.org/10.1109/TITS.2020.2984175) | IEEE TITS | 2020 | |
@@ -339,7 +339,7 @@ Dimensions describe the study-specific examples summarized in Table 11 of the su
 | Traffic speed | Guangzhou urban | `location` 214 × `day` 61 × `time of day` 144 | [Zenodo](https://doi.org/10.5281/zenodo.1205229) |
 | Traffic speed | Madrid highway | `location` 331 × `day` 120 × `time of day` 96 | [Madrid open data](https://datos.madrid.es/en/dataset/208627-0-transporte-ptomedida-historico) · [Study](https://doi.org/10.1109/ACCESS.2020.2964299) |
 | Traffic speed | Seattle freeway | `location` 323 × `time of day` 288 × `day` 30 | [Seattle Loop Data](https://github.com/zhiyongc/Seattle-Loop-Data) · [30-day study](https://doi.org/10.1016/j.patcog.2026.114342) |
-| Traffic speed | PeMS | `location` 11160 × `time of day` 288 × `day` 56 | [PeMS-8W speed data](https://doi.org/10.5281/zenodo.3939792) · [Study](https://doi.org/10.1016/j.trc.2021.103226) |
+| Traffic speed | PeMS | `location` 11160 × `time of day` 288 × `day` 56 | [PeMS-8W speed data](https://doi.org/10.5281/zenodo.3939792) |
 | Traffic speed | London | `location` 35912 × `time of day` 24 × `day` 30 | [Study](https://doi.org/10.1016/j.trc.2021.103226) · [Preprocessing notebook](https://github.com/xinychen/transdim/blob/master/datasets/London-data-set/data-analysis.ipynb) |
 | Traffic speed | Shenzhen | `location` 2545 × `time of day` 288 × `day` 7 | [Study](https://doi.org/10.1109/TITS.2025.3555449) |
 | Traffic flow/volume | PeMS District 8 | `location` 170 × `time of day` 288 × `day` 62 | [Caltrans](https://dot.ca.gov/programs/traffic-operations/mpr/pems-source) · [Flow benchmark study](https://doi.org/10.3390/s24248106) |
