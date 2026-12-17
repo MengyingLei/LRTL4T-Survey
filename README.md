@@ -32,7 +32,7 @@ The sections below broadly mirror the structure of the survey:
 3. **LRTL for transportation tasks**
    - Imputation, extrapolation, prediction, and others
 4. **Spatiotemporal constraints**
-   - Spatial structure (graph/Laplacian, variation, covariance/GP)  
+   - Spatial structure (graph/Laplacian, variation, covariance/Gaussian process (GP))  
    - Temporal structure (AR, Hankel, covariance/GP)
 5. **Datasets**
    - Traffic and mobility benchmarks
@@ -44,7 +44,7 @@ Items 1–4 organize papers in tables. In addition to **venue**, **year**, and *
 - **Constraint** tags:  
   `𝓡_` deterministic regularization; `𝓟_` Bayesian probabilistic prior;  
   `_{Lap}` graph/Laplacian constraint; `_{var}` smoothness/variation constraint;  
-  `_{AR}` autoregressive dynamics; `_{Hankel}` Hankel structure/embedding;  
+  `_{AR}` autoregressive dynamics; `_{Han}` Hankel structure/embedding;  
   `_{cov}` kernel or covariance (e.g., GP-style) modeling.
 
 ## Cite Us
@@ -343,8 +343,8 @@ If you find this survey useful for your research, please consider citing:
 | [Low-Rank Autoregressive Tensor Completion for Spatiotemporal Traffic Data Imputation](https://doi.org/10.1109/TITS.2021.3113608) | IEEE TITS | 2021 | 𝓡<sub>AR</sub> | [GitHub](https://github.com/xinychen/transdim) |
 | [Discovering Dynamic Patterns From Spatiotemporal Data With Time-Varying Low-Rank Autoregression](https://doi.org/10.1109/TKDE.2023.3294440) | IEEE TKDE | 2023 | 𝓡<sub>AR</sub> | [GitHub](https://github.com/xinychen/vars) |
 | [Bayesian Temporal Factorization for Multidimensional Time Series Prediction](https://doi.org/10.1109/TPAMI.2021.3066551) | IEEE TPAMI | 2021 | 𝓟<sub>AR</sub> | [GitHub](https://github.com/xinychen/transdim) |
-| [Low-Rank Hankel Tensor Completion for Traffic Speed Estimation](https://doi.org/10.1109/TITS.2023.3247961) | IEEE TITS | 2023 | 𝓡<sub>Hankel</sub> |
-| [Forecasting Urban Traffic States with Sparse Data Using Hankel Temporal Matrix Factorization](https://doi.org/10.1287/ijoc.2022.0197) | INFORMS Journal on Computing | 2024 | 𝓡<sub>Hankel</sub> | [GitHub](https://github.com/INFORMSJoC/2022.0197) |
+| [Low-Rank Hankel Tensor Completion for Traffic Speed Estimation](https://doi.org/10.1109/TITS.2023.3247961) | IEEE TITS | 2023 | 𝓡<sub>Han</sub> |
+| [Forecasting Urban Traffic States with Sparse Data Using Hankel Temporal Matrix Factorization](https://doi.org/10.1287/ijoc.2022.0197) | INFORMS Journal on Computing | 2024 | 𝓡<sub>Han</sub> | [GitHub](https://github.com/INFORMSJoC/2022.0197) |
 | [Generalized Least Squares Kernelized Tensor Factorization](https://arxiv.org/abs/2412.07041) | arXiv | 2024 | 𝓡<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/GLSKF) |
 | [Bayesian Kernelized Matrix Factorization for Spatiotemporal Traffic Data Imputation and Kriging](https://doi.org/10.1109/TITS.2022.3161792) | IEEE TITS | 2022 | 𝓟<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/stBKLM) |
 | [Bayesian Complementary Kernelized Learning for Multidimensional Spatiotemporal Data](https://arxiv.org/abs/2208.09978) | arXiv | 2022 | 𝓟<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/stBKLM) |
