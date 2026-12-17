@@ -1,65 +1,23 @@
-# LRTL4T-Survey: Survey about Low-Rank Tensor Learning (LRTL) for spatiotemporal Traffic data
+# LRTL4T-Survey
 
-Papers and resources on LRTL (Low-Rank Tensor Learning) for spatiotemporal Transportation (traffic state and mobility) data. 
-
-<p align="center">
-<img src="./image/framework.png" style="width: 100%">
-</p>
+Papers and resources on Low-Rank Tensor Learning (LRTL) for Transportation (traffic state and mobility) data. 
 
 ## About
-This repository is a companion to our [`Survey`](https://doi.org/10.1016/j.ait.2025.100035) (PDF version: [LRTL4T_Survey.pdf](LRTL4T_Survey.pdf)):
-> Lei, Mengying and Sun, Lijun (2025).  
-> Low-rank tensor learning for spatiotemporal traffic and mobility data: A survey.
-> *Artificial Intelligence for Transportation*, 3, 100035.
 
-<!-- - :page_facing_up: Survey PDF: [`LRTL4T_Survey.pdf`](LRTL4T_Survey.pdf)  
-- :globe_with_meridians: Publisher version: Open access on the [journal page](https://doi.org/10.1016/j.ait.2025.100035) -->
+This repository accompanies *Low-rank tensor learning for spatiotemporal traffic and mobility data: A survey*, published in *Artificial Intelligence for Transportation*, volumes 3–4 (2025), article 100035.
+[Journal article](https://doi.org/10.1016/j.ait.2025.100035) · [Survey PDF](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf) · [BibTeX](#cite-us)
+
+<p align="center">
+  <img src="./image/framework.png" width="100%">
+  <br>
+  <em>Overview of transportation contexts and low-rank tensor learning methods.</em>
+</p>
 
 The goals of this repository are to:
-- Organize existing LRTL methods for traffic data in a consistent taxonomy;
+- Organize existing LRTL methods for spatiotemporal traffic data in a consistent taxonomy;
 - Provide links to papers, preprints, code, and datasets.
-<!-- - highlight relevant datasets that have been used in the literature. -->
 
 If you work on related topics, feel free to suggest additional references or corrections.
-
-## How the list is organized
-The sections below broadly mirror the structure of the survey:
-1. **Deterministic LRTL**
-   - Tensor decomposition models (CP, Tucker, and variants)
-   - Rank-surrogate regularization (nuclear norms, truncated nuclear norms, Schatten-p, etc.)
-2. **Bayesian probabilistic LRTL**
-   - Bayesian probablistic factorization models with uncertainty quantification
-3. **LRTL for transportation tasks**
-   - Imputation, extrapolation, prediction, and others
-4. **Spatiotemporal constraints**
-   - Spatial structure (graph/Laplacian, variation, covariance/Gaussian process (GP))  
-   - Temporal structure (AR, Hankel, covariance/GP)
-5. **Datasets**
-   - Traffic and mobility benchmarks
-
-Items 1–4 organize papers in tables. In addition to **venue**, **year**, and **code** links, columns may include **technique** and **constraint** information, depending on the subsection.
-
-**Notation used in tables**
-- **Technique** examples: CP, Tucker, NN (nuclear norm), TNN (truncated nuclear norm), TT (tensor train), TD (triple decomposition), TR (tensor ring), DPD (dimension preserved decomposition), CP-B (Bayesian CP), TR-B (Bayesian TR).
-- **Constraint** tags:  
-  `𝓡_` deterministic regularization; `𝓟_` Bayesian probabilistic prior;  
-  `_{Lap}` graph/Laplacian constraint; `_{var}` smoothness/variation constraint;  
-  `_{AR}` autoregressive dynamics; `_{Han}` Hankel structure/embedding;  
-  `_{cov}` kernel or covariance (e.g., GP-style) modeling.
-
-## Cite Us
-If you find this survey useful for your research, please consider citing:
-```bibtex
-@article{lei2025lrtl4t,
-  title     = {Low-rank tensor learning for spatiotemporal traffic and mobility data: A survey},
-  author    = {Lei, Mengying and Sun, Lijun},
-  journal   = {Artificial Intelligence for Transportation},
-  volume    = {3},
-  pages     = {100035},
-  year      = {2025},
-  publisher = {Elsevier}
-}
-```
 
 ## :bookmark_tabs: Table of Contents
 - [Deterministic LRTL](#deterministic-lrtl)
@@ -76,6 +34,28 @@ If you find this survey useful for your research, please consider citing:
     - [Spatial Constraints](#spatial-constraints)
     - [Temporal Constraints](#temporal-constraints)
 - [Datasets](#datasets)
+
+| Browse by | What you can find |
+| --- | --- |
+| [Deterministic LRTL](#deterministic-lrtl) | [Tensor decompositions](#tensor-decomposition) and [Rank-surrogate regularization](#rank-surrogate-regularization). |
+| [Probabilistic LRTL](#probabilistic-lrtl) | [Bayesian factorization](#bayesian-probabilistic-factorization). |
+| [Transportation tasks](#lrtl-for-transportation-tasks) | [Imputation](#imputation), [Extrapolation](#extrapolation), [Prediction](#prediction), and [pattern discovery, anomaly detection, and regression](#other-tasks). |
+| [Spatiotemporal constraints](#spatiotemporal-constraints) | [Spatial constraints](#spatial-constraints) and [Temporal constraints](#temporal-constraints). |
+| [Datasets](#datasets) | Example tensor dimensions, benchmark files, and data providers. |
+
+A study can appear under its method, task, and constraints. Journal entries use the year of the published volume when available. A link marked *preprint* opens an earlier version. An empty code cell means that this index does not list an implementation. To suggest a paper, dataset, or correction, [open an issue](https://github.com/MengyingLei/LRTL4T-Survey/issues).
+
+### Notation used in the tables
+
+| Notation | Meaning |
+| --- | --- |
+| CP, Tucker, TT, TR, TD | CANDECOMP/PARAFAC, Tucker, tensor train, tensor ring, and triple decomposition |
+| NN, TNN, Schatten-p | Nuclear norm, truncated nuclear norm, and Schatten-p penalty |
+| TF, MF, SVD, DPD | Tensor factorization, matrix factorization, singular value decomposition, and dimension-preserved decomposition |
+| CP-B, TR-B | Bayesian CP and Bayesian tensor ring |
+| GP, AR, MAP | Gaussian process, autoregression, and maximum a posteriori estimation |
+| 𝓡, 𝓟 | A deterministic regularizer and a Bayesian prior, respectively |
+| Lap, var, AR, Han, cov | Graph Laplacian, variation or smoothness, autoregression, Hankel structure, and covariance or kernel structure |
 
 ## Deterministic LRTL
 <p align="center">
@@ -351,21 +331,40 @@ If you find this survey useful for your research, please consider citing:
 | [Scalable Spatiotemporally Varying Coefficient Modeling with Bayesian Kernelized Tensor Regression](https://doi.org/10.1214/24-BA1428) | Bayesian Analysis | 2024 | 𝓟<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/stBKLM) [CRAN](https://cran.r-project.org/package=BKTR) |
 
 ## Datasets
-| Type | Dataset | Size | Link |
-| :--------: | :--------: | -------- | -------- |
-| Traffic speed | Guangzhou urban | `location` 214 × `day` 61 × `time of day` 144 | [Link](https://doi.org/10.5281/zenodo.1205229) |
-| Traffic speed | Seattle freeway | `location` 323 × `time of day` 288 × `day` 30 |
-| Traffic speed | PeMS | `location` 11160 × `time of day` 288 × `day` 59 |
-| Traffic speed | London | `location` 35912 × `time of day` 24 × `day` 30 | [Link](https://movement.uber.com) |
-| Traffic speed | Shenzhen | `location` 2545 × `time of day` 288 × `day` 7 |
-| Traffic flow/volume | PeMS | `location` 11160 × `time of day` 288 × `day` 84 |
-| Traffic flow/volume | Portland highway | `location` 1156 × `time of day` 96 × `day` 90 | [Link](https://portal.its.pdx.edu/home) |
-| Traffic flow/volume | Hangzhou metro | `location` 80 × `time of day` 108 × `day` 25 | [Link](https://tianchi.aliyun.com/competition/entrance/231708/information) |
-| Traffic flow/volume | Guangzhou metro | `station` 148 × `day` 14 × `time of day` 96 | |
-| OD | Abilene | `OD pair` 144 × `time of day` 288 × `day` 168 | [Link](https://www.cs.bu.edu/fac/crovella/abilene-distro.tar) |
-| OD | GÉANT | `OD pair` 529 × `time of day` 96 × `day` 112 | [Link](https://totem.info.ucl.ac.be/dataset.html) |
-| OD | Xuhui, Shanghai | `OD pair` 289 × `time of day` 64 × `day` 14 |
-| Occupancy | Birmingham | `location` 30 × `time of day` 18 × `day` 77 | [Link](https://archive.ics.uci.edu/ml/datasets/Parking+Birmingham) |
-| Demand (Trip record) | NYC, taxi | `zone` 69 × `zone` 69 × `time slot` 3653 | [Link](https://www1.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
-| Demand (Trip record) | Montreal, BIXI | `station` 587 × `day` 196 × `covariate` 19 | [Link](https://bixi.com/en) |
-| Trajectory | Chengdu | `time interval` 588 × `link` 114 |
+
+Dimensions describe the study-specific examples summarized in Table 11 of the survey. A data portal may cover additional locations and dates. For Montréal BIXI, the third dimension contains covariates used to model daily station demand.
+
+| Type | Dataset | Example tensor | Data or study |
+| -------- | -------- | -------- | -------- |
+| Traffic speed | Guangzhou urban | `location` 214 × `day` 61 × `time of day` 144 | [Zenodo](https://doi.org/10.5281/zenodo.1205229) |
+| Traffic speed | Madrid highway | `location` 331 × `day` 120 × `time of day` 96 | [Madrid open data](https://datos.madrid.es/en/dataset/208627-0-transporte-ptomedida-historico) · [Study](https://doi.org/10.1109/ACCESS.2020.2964299) |
+| Traffic speed | Seattle freeway | `location` 323 × `time of day` 288 × `day` 30 | [Seattle Loop Data](https://github.com/zhiyongc/Seattle-Loop-Data) · [30-day study](https://doi.org/10.1016/j.patcog.2026.114342) |
+| Traffic speed | PeMS | `location` 11160 × `time of day` 288 × `day` 56 | [PeMS-8W speed data](https://doi.org/10.5281/zenodo.3939792) · [Study](https://doi.org/10.1016/j.trc.2021.103226) |
+| Traffic speed | London | `location` 35912 × `time of day` 24 × `day` 30 | [Study](https://doi.org/10.1016/j.trc.2021.103226) · [Preprocessing notebook](https://github.com/xinychen/transdim/blob/master/datasets/London-data-set/data-analysis.ipynb) |
+| Traffic speed | Shenzhen | `location` 2545 × `time of day` 288 × `day` 7 | [Study](https://doi.org/10.1109/TITS.2025.3555449) |
+| Traffic flow/volume | PeMS District 8 | `location` 170 × `time of day` 288 × `day` 62 | [Caltrans](https://dot.ca.gov/programs/traffic-operations/mpr/pems-source) · [Flow benchmark study](https://doi.org/10.3390/s24248106) |
+| Traffic flow/volume | Portland highway | `location` 1156 × `time of day` 96 × `day` 31 | [Benchmark files](https://github.com/xinychen/transdim/tree/master/datasets/Portland-data-set) · [Study](https://doi.org/10.1109/TITS.2021.3113608) |
+| Traffic flow/volume | Hangzhou metro | `location` 80 × `time of day` 108 × `day` 25 | [Benchmark files](https://github.com/xinychen/transdim/tree/master/datasets/Hangzhou-data-set) |
+| Traffic flow/volume | Guangzhou metro | `station` 148 × `day` 14 × `time of day` 96 | [Study](https://doi.org/10.1155/2020/8810753) |
+| Internet traffic (OD pairs) | Abilene | `OD pair` 144 × `time of day` 288 × `day` 168 | [Boston University archive](https://www.cs.bu.edu/fac/crovella/abilene-distro.tar) |
+| Internet traffic (OD pairs) | GÉANT | `OD pair` 529 × `time of day` 96 × `day` 112 | [TOTEM archive](https://totem.info.ucl.ac.be/dataset.html) |
+| Travel demand (OD pairs) | Xuhui, Shanghai | `OD pair` 289 × `time of day` 64 × `day` 14 | [Study](https://doi.org/10.1016/j.trc.2022.103737) |
+| Occupancy | Birmingham | `location` 30 × `time of day` 18 × `day` 77 | [UCI repository](https://doi.org/10.24432/C51K5Z) |
+| Travel demand | New York City taxi | `origin zone` 69 × `destination zone` 69 × `time slot` 3653 | [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
+| Travel demand | Montréal BIXI | `station` 587 × `day` 196 × `covariate` 19 | [BIXI trip history](https://bixi.com/en/open-data) · [Study design tensor](https://doi.org/10.1214/24-BA1428) |
+| Trajectory | Chengdu | `time interval` 588 × `link` 114 | [Survey, Table 11](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf) |
+
+## Cite Us
+
+```bibtex
+@article{lei2025lrtl4t,
+  title     = {Low-rank tensor learning for spatiotemporal traffic and mobility data: A survey},
+  author    = {Lei, Mengying and Sun, Lijun},
+  journal   = {Artificial Intelligence for Transportation},
+  volume    = {3--4},
+  pages     = {100035},
+  year      = {2025},
+  doi       = {10.1016/j.ait.2025.100035},
+  publisher = {Elsevier}
+}
+```
