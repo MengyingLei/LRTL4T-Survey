@@ -49,13 +49,13 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 | Notation | Meaning |
 | --- | --- |
-| CP, Tucker, TT, TR, TD | CANDECOMP/PARAFAC, Tucker, tensor train, tensor ring, and triple decomposition |
+| CP, TT, TR, TD | CANDECOMP/PARAFAC, tensor train, tensor ring, and triple decomposition |
 | NN, TNN, Schatten-p | Nuclear norm, truncated nuclear norm, and Schatten-p penalty |
 | TF, MF, SVD, DPD | Tensor factorization, matrix factorization, singular value decomposition, and dimension-preserved decomposition |
 | CP-B, TR-B | Bayesian CP and Bayesian tensor ring |
 | GP, AR, MAP | Gaussian process, autoregression, and maximum a posteriori estimation |
 | 𝓡, 𝓟 | A deterministic regularizer and a Bayesian prior, respectively |
-| Lap, var, AR, Han, cov | Graph Laplacian, variation or smoothness, autoregression, Hankel structure, and covariance or kernel structure |
+| Lap, var, cov | Graph Laplacian, variation or smoothness, and covariance/kernel structure |
 
 ## Deterministic LRTL
 <p align="center">
@@ -332,7 +332,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 ## Datasets
 
-Dimensions describe the study-specific examples summarized in Table 11 of the survey. A data portal may cover additional locations and dates. For Montréal BIXI, the third dimension contains covariates used to model daily station demand.
+Dimensions describe the study-specific examples summarized in Table 11 of the survey. A data portal may cover additional locations and dates. [Survey PDF](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf)
 
 | Type | Dataset | Example tensor | Data or study |
 | -------- | -------- | -------- | -------- |
@@ -353,6 +353,8 @@ Dimensions describe the study-specific examples summarized in Table 11 of the su
 | Travel demand | New York City taxi | `origin zone` 69 × `destination zone` 69 × `time slot` 3653 | [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
 | Travel demand | Montréal BIXI | `station` 587 × `day` 196 × `covariate` 19 | [BIXI trip history](https://bixi.com/en/open-data) · [Study design tensor](https://doi.org/10.1214/24-BA1428) |
 | Trajectory | Chengdu | `time interval` 588 × `link` 114 | [Survey, Table 11](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf) |
+
+For Montréal BIXI, the third dimension contains covariates used to model daily station demand.
 
 ## Cite Us
 
