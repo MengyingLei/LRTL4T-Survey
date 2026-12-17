@@ -43,7 +43,7 @@ If you work on related topics, feel free to suggest additional references or cor
 | [Spatiotemporal constraints](#spatiotemporal-constraints) | [Spatial constraints](#spatial-constraints) and [Temporal constraints](#temporal-constraints). |
 | [Datasets](#datasets) | Example tensor dimensions, benchmark files, and data providers. |
 
-A study can appear under its method, task, and constraints. Journal entries use the year of the published volume when available. A link marked *preprint* opens an earlier version. An empty code cell means that this index does not list an implementation. To suggest a paper, dataset, or correction, [open an issue](https://github.com/MengyingLei/LRTL4T-Survey/issues).
+A study can appear under its method, task, and constraints. Journal entries use the year of the published volume when available. To suggest a paper, dataset, or correction, [open an issue](https://github.com/MengyingLei/LRTL4T-Survey/issues).
 
 ### Notation used in the tables
 
