@@ -49,11 +49,11 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 | Notation | Meaning |
 | --- | --- |
-| CP, TT, TR, TD | CANDECOMP/PARAFAC, Tensor Train, Tensor Ring, Triple Decomposition |
-| NN, TNN, Schatten-p | Nuclear Norm, Truncated Nuclear Norm, Schatten-p penalty |
-| TF, MF, SVD, DPD | Tensor Factorization, Matrix Factorization, Singular Value Decomposition, Dimension-Preserved Decomposition |
-| CP-B, TR-B | Bayesian CP, Bayesian Tensor Ring |
-| GP, AR, MAP | Gaussian process, Autoregression, Maximum a posteriori estimation |
+| CP, TT, TR, TD | CANDECOMP/PARAFAC, tensor train, tensor ring, triple decomposition |
+| NN, TNN, Schatten-p | Nuclear norm, truncated nuclear norm, Schatten-p penalty |
+| TF, MF, SVD, DPD | Tensor factorization, matrix factorization, singular value decomposition, dimension-preserved decomposition |
+| CP-B, TR-B | Bayesian CP, Bayesian tensor ring |
+| GP, AR, MAP | Gaussian process, autoregression, maximum a posteriori estimation |
 | 𝓡, 𝓟 | A deterministic regularizer and a Bayesian prior, respectively |
 | Lap, var, cov | Graph Laplacian, variation or smoothness, covariance/kernel structure |
 
