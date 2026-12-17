@@ -49,13 +49,13 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 | Notation | Meaning |
 | --- | --- |
-| CP, TT, TR, TD | CANDECOMP/PARAFAC, tensor train, tensor ring, and triple decomposition |
-| NN, TNN, Schatten-p | Nuclear norm, truncated nuclear norm, and Schatten-p penalty |
-| TF, MF, SVD, DPD | Tensor factorization, matrix factorization, singular value decomposition, and dimension-preserved decomposition |
-| CP-B, TR-B | Bayesian CP and Bayesian tensor ring |
-| GP, AR, MAP | Gaussian process, autoregression, and maximum a posteriori estimation |
+| CP, TT, TR, TD | CANDECOMP/PARAFAC, Tensor Train, Tensor Ring, Triple Decomposition |
+| NN, TNN, Schatten-p | Nuclear Norm, Truncated Nuclear Norm, Schatten-p penalty |
+| TF, MF, SVD, DPD | Tensor Factorization, Matrix Factorization, Singular Value Decomposition, Dimension-Preserved Decomposition |
+| CP-B, TR-B | Bayesian CP, Bayesian Tensor Ring |
+| GP, AR, MAP | Gaussian process, Autoregression, Maximum a posteriori estimation |
 | 𝓡, 𝓟 | A deterministic regularizer and a Bayesian prior, respectively |
-| Lap, var, cov | Graph Laplacian, variation or smoothness, and covariance/kernel structure |
+| Lap, var, cov | Graph Laplacian, variation or smoothness, covariance/kernel structure |
 
 ## Deterministic LRTL
 <p align="center">
@@ -73,7 +73,6 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Learning Spatiotemporal Latent Factors of Traffic via Regularized Tensor Factorization: Imputing Missing Values and Forecasting](https://doi.org/10.1109/TKDE.2019.2954868) | IEEE TKDE | 2021 | |
 | [Embedding Traffic Network Characteristics Using Tensor for Improved Traffic Prediction](https://doi.org/10.1109/TITS.2020.2984175) | IEEE TITS | 2021 | |
 | [Spatial—Temporal Traffic Flow Data Restoration and Prediction Method Based on the Tensor Decomposition](https://doi.org/10.3390/app11199220) | Applied Sciences | 2021 | |
-| [Diagnosing Spatiotemporal Traffic Anomalies With Low-Rank Tensor Autoregression](https://doi.org/10.1109/TITS.2020.3044466) | IEEE TITS | 2021 | |
 | [Spatiotemporal Tensor Completion for Improved Urban Traffic Imputation](https://doi.org/10.1109/TITS.2021.3062999) | IEEE TITS | 2022 | |
 | [Traffic forecasting with missing data via low rank dynamic mode decomposition of tensor](https://doi.org/10.1049/itr2.12200) | IET Intelligent Transport Systems | 2022 | |
 | [A Customized Data Fusion Tensor Approach for Interval-Wise Missing Network Volume Imputation](https://doi.org/10.1109/TITS.2023.3289193) | IEEE TITS | 2023 | |
@@ -87,7 +86,6 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Spatial-temporal traffic speed patterns discovery and incomplete data recovery via SVD-combined tensor decomposition](https://doi.org/10.1016/j.trc.2017.10.023) | Transportation Research Part C | 2018 | |
 | [Tensor Decomposition for Spatial—Temporal Traffic Flow Prediction with Sparse Data](https://doi.org/10.3390/s20216046) | Sensors | 2020 | |
 | [Urban Traffic Data Imputation With Detrending and Tensor Decomposition](https://doi.org/10.1109/ACCESS.2020.2964299) | IEEE Access | 2020 | |
-| [Discovering Dynamic Patterns From Spatiotemporal Data With Time-Varying Low-Rank Autoregression](https://doi.org/10.1109/TKDE.2023.3294440) | IEEE TKDE | 2024 | [GitHub](https://github.com/xinychen/vars) |
 | [A Fast Spatial-temporal Information Compression algorithm for online real-time forecasting of traffic flow with complex nonlinear patterns](https://doi.org/10.1016/j.chaos.2024.114852) | Chaos, Solitons & Fractals | 2024 | |
 | [Spatial–temporal regularized tensor decomposition method for traffic speed data imputation](https://doi.org/10.1007/s41060-023-00412-w) | International Journal of Data Science and Analytics | 2024 | |
 | [TuckerAPP: A novel spatiotemporal Tucker decomposition approach for traffic imputation](https://doi.org/10.1016/j.sigpro.2025.110383) | Signal Processing | 2026 | [GitHub](https://github.com/GongWenwuu/STRTD) |
@@ -119,20 +117,21 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Internet traffic tensor completion with tensor nuclear norm](https://doi.org/10.1007/s10589-023-00545-5) |  Computational Optimization and Applications | 2024 | |
 | [Low-Rank Tensor and Hybrid Smoothness Regularization-Based Approach for Traffic Data Imputation With Multimodal Missing](https://doi.org/10.1109/TITS.2024.3440011) | IEEE TITS | 2024 | |
 | [Laplacian Convolutional Representation for Traffic Time Series Imputation](https://doi.org/10.1109/TKDE.2024.3419698) | IEEE TKDE | 2024 | [GitHub](https://github.com/xinychen/LCR) |
-| [MNT-TNN: Spatiotemporal Traffic Data Imputation via Compact Multimode Nonlinear Transform-based Tensor Nuclear Norm](https://arxiv.org/abs/2503.22955) | arXiv | 2025 | |
+| [MNT-TNN: spatiotemporal traffic data imputation via compact multimode nonlinear transform-based tensor nuclear norm](https://doi.org/10.1016/j.trc.2025.105348) | Transportation Research Part C | 2025 | [GitHub](https://github.com/Luoauoa/MNT-TNN) |
 | [A Flexible Approach Based on Hybrid Global Low-Rankness and Smoothness Regularization With Nonlocal Structure for Traffic Data Imputation](https://doi.org/10.1109/TITS.2025.3541448) | IEEE TITS | 2025 | |
-| [Dual-domain low-rank tensor completion for traffic data recovery](https://doi.org/10.1016/j.apm.2025.116404) | Applied Mathematical Modelling | 2025 | |
+| [Dual-domain low-rank tensor completion for traffic data recovery](https://doi.org/10.1016/j.apm.2025.116404) | Applied Mathematical Modelling | 2026 | |
+| [STELLAR: Spatio-Temporal Tensor Completion via Low-Rankness and Smoothness of Difference Features for Traffic Data Imputation](https://doi.org/10.1109/TITS.2026.3706346) | IEEE TITS | 2026 | [GitHub](https://github.com/IAmEzreal/STELLAR) |
 
 #### Truncated Nuclear Norm (TNN)
 | Paper | Venue | Year | Code |
 | -------- | :--------: | -------- | :--------: |
 | [A nonconvex low-rank tensor completion model for spatiotemporal traffic data imputation](https://doi.org/10.1016/j.trc.2020.102673) | Transportation Research Part C | 2020 | [GitHub](https://github.com/xinychen/transdim) |
-| [Spatio-Temporal Constraint-Based Low Rank Matrix Completion Approaches for Road Traffic Networks](https://doi.org/10.1109/TITS.2021.3124613) | IEEE TITS | 2021 | |
-| [Low-Rank Autoregressive Tensor Completion for Spatiotemporal Traffic Data Imputation](https://doi.org/10.1109/TITS.2021.3113608) | IEEE TITS | 2021 | [GitHub](https://github.com/xinychen/transdim) |
-| [Low-Rank Hankel Tensor Completion for Traffic Speed Estimation](https://doi.org/10.1109/TITS.2023.3247961) | IEEE TITS | 2023 | |
+| [Spatio-Temporal Constraint-Based Low Rank Matrix Completion Approaches for Road Traffic Networks](https://doi.org/10.1109/TITS.2021.3124613) | IEEE TITS | 2022 | |
+| [Low-Rank Autoregressive Tensor Completion for Spatiotemporal Traffic Data Imputation](https://doi.org/10.1109/TITS.2021.3113608) | IEEE TITS | 2022 | [GitHub](https://github.com/xinychen/transdim) |
 | [Low-Rank Tensor Completion With 3-D Spatiotemporal Transform for Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3422214) | IEEE TITS | 2024 | |
 | [Nonnegative low-rank tensor completion method for spatiotemporal traffic data](https://doi.org/10.1007/s11042-023-15511-w) | Multimedia Tools and Applications | 2024 | |
 | [Convolutional Low-Rank Tensor Representation for Structural Missing Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3430039) | IEEE TITS | 2024 | |
+| [Mode-wise low-rank autoregressive tensor completion for traffic data imputation](https://doi.org/10.1016/j.apm.2026.117098) | Applied Mathematical Modelling | 2026 | [GitHub](https://github.com/zhgithub1234/MLATC) |
 
 #### Schatten-p
 | Paper | Venue | Year | Code |
@@ -142,7 +141,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Spatio-Temporal Traffic Data Tensor Restoration Method Based on Direction Weighting and P-Shrinkage Norm](https://doi.org/10.1155/2022/3304677) | Mathematical Problems in Engineering | 2022 | |
 | [Classification of the Traffic Status Subcategory with ETC Gantry Data: An Improved Support Tensor Machine Approach](https://doi.org/10.1155/2023/2765937) | Journal of Advanced Transportation | 2023 | |
 | [Correlating sparse sensing for large-scale traffic speed estimation: A Laplacian-enhanced low-rank tensor kriging approach](https://doi.org/10.1016/j.trc.2023.104190) | Transportation Research Part C | 2023 | [GitHub](https://github.com/tongnie/tensor4kriging) |
-| [A Flexible and Robust Tensor Completion Approach for Traffic Data Recovery With Low-Rankness](https://doi.org/10.1109/TITS.2023.3319033) | IEEE TITS | 2023 | [GitHub](https://github.com/LiyangHu97/RSCPN) |
+| [A Flexible and Robust Tensor Completion Approach for Traffic Data Recovery With Low-Rankness](https://doi.org/10.1109/TITS.2023.3319033) | IEEE TITS | 2024 | [GitHub](https://github.com/LiyangHu97/RSCPN) |
 
 #### Others
 | Paper | Venue | Year | Code |
@@ -151,9 +150,9 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [HRST-LR: A Hessian Regularization Spatio-Temporal Low Rank Algorithm for Traffic Data Imputation](https://doi.org/10.1109/TITS.2023.3279321) | IEEE TITS | 2023 | |
 | [Spatiotemporal traffic data completion with truncated minimax-concave penalty](https://doi.org/10.1016/j.trc.2024.104657) | Transportation Research Part C | 2024 | |
 | [Composite Nonconvex Low-Rank Tensor Completion With Joint Structural Regression for Traffic Sensor Networks Data Recovery](https://doi.org/10.1109/TCSS.2024.3406629) | IEEE Transactions on Computational Social Systems | 2024 | |
-| [Low-Rank and Deep Plug-and-Play Priors for Missing Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3493864) | IEEE TITS | 2024 | |
 | [Tensor Train Factorization with Spatio-temporal Smoothness for Streaming Low-rank Tensor Completion](https://doi.org/10.1007/s11464-021-0443-6) | Frontiers of Mathematics | 2024 | |
-| [Vehicle State Recovery: A Tailored Laplace Function-Based Tensor Completion Approach](https://doi.org/10.1109/TIV.2024.3471810) | IEEE Transactions on Intelligent Vehicles | 2024 | |
+| [Low-Rank and Deep Plug-and-Play Priors for Missing Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3493864) | IEEE TITS | 2025 | |
+| [Vehicle State Recovery: A Tailored Laplace Function-Based Tensor Completion Approach](https://doi.org/10.1109/TIV.2024.3471810) | IEEE Transactions on Intelligent Vehicles | 2025 | |
 | [Missing Traffic Data Imputation based on Tensor Completion and Graph Network Fusion](https://doi.org/10.1177/03611981251330889) | Transportation Research Record | 2025 | |
 | [Robust Tensor Completion via Gradient Tensor Nuclear L1-L2 Norm for Traffic Data Recovery](https://arxiv.org/abs/2506.22732) | IEEE TITS | 2026 | [GitHub](https://github.com/HaoShu2000/RTC-GTNLN) |
 
@@ -177,7 +176,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Bayesian Kernelized Matrix Factorization for Spatiotemporal Traffic Data Imputation and Kriging](https://doi.org/10.1109/TITS.2022.3161792) | IEEE TITS | 2022 | [GitHub](https://github.com/MengyingLei/stBKLM) |
 | [Bayesian Complementary Kernelized Learning for Multidimensional Spatiotemporal Data](https://arxiv.org/abs/2208.09978) | arXiv | 2022 | [GitHub](https://github.com/MengyingLei/stBKLM) |
 | [Multi-residual tensor completion for spatiotemporal data imputation](https://doi.org/10.1016/j.iot.2024.101114) | Internet of Things | 2024 | |
-| [Scalable Spatiotemporally Varying Coefficient Modeling with Bayesian Kernelized Tensor Regression](https://doi.org/10.1214/24-BA1428) | Bayesian Analysis | 2024 | [GitHub](https://github.com/MengyingLei/stBKLM) [CRAN](https://cran.r-project.org/package=BKTR) |
+| [Scalable Spatiotemporally Varying Coefficient Modeling with Bayesian Kernelized Tensor Regression](https://doi.org/10.1214/24-BA1428) | Bayesian Analysis | 2025 | [GitHub](https://github.com/MengyingLei/stBKLM) · [R (CRAN)](https://cran.r-project.org/package=BKTR) · [Python (PyPI)](https://pypi.org/project/pyBKTR/) |
 | [Bayesian Robust Tensor Decomposition Based on MCMC Algorithm for Traffic Data Completion](https://doi.org/10.1049/sil2/4762771) | IET Signal Processing | 2025 | |
 | [Collaborative Bayesian Tensor Factorization-Based Reliable Traffic Speed Data Prediction in T-CPS](https://doi.org/10.1109/TITS.2025.3564318) | IEEE TITS | 2025 | |
 
@@ -185,7 +184,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | Paper | Venue | Year | Code |
 | -------- | :--------: | -------- | :--------: |
 | [A BPCA based missing value imputing method for traffic flow volume data](https://doi.org/10.1109/IVS.2008.4621153) | IEEE Symposium on Intelligent Vehicle | 2008 | |
-| [Traffic Estimation and Prediction via Online Variational Bayesian Subspace Filtering](https://doi.org/10.1109/TITS.2020.3048959) | IEEE TITS | 2021 | |
+| [Traffic Estimation and Prediction via Online Variational Bayesian Subspace Filtering](https://doi.org/10.1109/TITS.2020.3048959) | IEEE TITS | 2022 | |
 | [A Low-Rank Bayesian Temporal Matrix Factorization for the Transfer Time Prediction Between Metro and Bus Systems](https://doi.org/10.1109/TITS.2023.3349211) | IEEE TITS | 2024 | |
 | [Sparse Bayesian Tensor Completion for Data Recovery in Intelligent IoT Systems](https://doi.org/10.1109/JIOT.2024.3378202) | IEEE Internet of Things Journal | 2024 | |
 | [A Bayesian tensor ring decomposition model with automatic rank determination for spatiotemporal traffic data imputation](https://doi.org/10.1016/j.apm.2024.115654) | Applied Mathematical Modelling | 2025 | |
@@ -327,11 +326,8 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Dual-domain low-rank tensor completion for traffic data recovery](https://doi.org/10.1016/j.apm.2025.116404) | Applied Mathematical Modelling | 2025 | 𝓡<sub>var</sub> |
 | [Short-Term Traffic Prediction Based on Dynamic Tensor Completion](https://doi.org/10.1109/TITS.2015.2513411) | IEEE TITS | 2016 | 𝓡<sub>AR</sub> |
 | [Learning Spatiotemporal Latent Factors of Traffic via Regularized Tensor Factorization: Imputing Missing Values and Forecasting](https://doi.org/10.1109/TKDE.2019.2954868) | IEEE TKDE | 2019 | 𝓡<sub>AR</sub> |
-| [Diagnosing Spatiotemporal Traffic Anomalies With Low-Rank Tensor Autoregression](https://doi.org/10.1109/TITS.2020.3044466) | IEEE TITS | 2021 | 𝓡<sub>AR</sub> |
 | [Low-Rank Autoregressive Tensor Completion for Spatiotemporal Traffic Data Imputation](https://doi.org/10.1109/TITS.2021.3113608) | IEEE TITS | 2021 | 𝓡<sub>AR</sub> | [GitHub](https://github.com/xinychen/transdim) |
-| [Discovering Dynamic Patterns From Spatiotemporal Data With Time-Varying Low-Rank Autoregression](https://doi.org/10.1109/TKDE.2023.3294440) | IEEE TKDE | 2023 | 𝓡<sub>AR</sub> | [GitHub](https://github.com/xinychen/vars) |
 | [Bayesian Temporal Factorization for Multidimensional Time Series Prediction](https://doi.org/10.1109/TPAMI.2021.3066551) | IEEE TPAMI | 2021 | 𝓟<sub>AR</sub> | [GitHub](https://github.com/xinychen/transdim) |
-| [Low-Rank Hankel Tensor Completion for Traffic Speed Estimation](https://doi.org/10.1109/TITS.2023.3247961) | IEEE TITS | 2023 | 𝓡<sub>Han</sub> |
 | [Forecasting Urban Traffic States with Sparse Data Using Hankel Temporal Matrix Factorization](https://doi.org/10.1287/ijoc.2022.0197) | INFORMS Journal on Computing | 2024 | 𝓡<sub>Han</sub> | [GitHub](https://github.com/INFORMSJoC/2022.0197) |
 | [Generalized Least Squares Kernelized Tensor Factorization](https://arxiv.org/abs/2412.07041) | arXiv | 2024 | 𝓡<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/GLSKF) |
 | [Bayesian Kernelized Matrix Factorization for Spatiotemporal Traffic Data Imputation and Kriging](https://doi.org/10.1109/TITS.2022.3161792) | IEEE TITS | 2022 | 𝓟<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/stBKLM) |
@@ -340,7 +336,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 ## Datasets
 
-Dimensions describe the study-specific examples summarized in Table 11 of the survey. A data portal may cover additional locations and dates. [Survey PDF](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf)
+Dimensions describe the study-specific examples summarized in Table 11 of the survey. A data portal may cover additional locations and dates.
 
 | Type | Dataset | Example tensor | Data or study |
 | -------- | -------- | -------- | -------- |
@@ -354,13 +350,11 @@ Dimensions describe the study-specific examples summarized in Table 11 of the su
 | Traffic flow/volume | Portland highway | `location` 1156 × `time of day` 96 × `day` 31 | [Benchmark files](https://github.com/xinychen/transdim/tree/master/datasets/Portland-data-set) · [Study](https://doi.org/10.1109/TITS.2021.3113608) |
 | Traffic flow/volume | Hangzhou metro | `location` 80 × `time of day` 108 × `day` 25 | [Benchmark files](https://github.com/xinychen/transdim/tree/master/datasets/Hangzhou-data-set) |
 | Traffic flow/volume | Guangzhou metro | `station` 148 × `day` 14 × `time of day` 96 | [Study](https://doi.org/10.1155/2020/8810753) |
-| Internet traffic (OD pairs) | Abilene | `OD pair` 144 × `time of day` 288 × `day` 168 | [Boston University archive](https://www.cs.bu.edu/fac/crovella/abilene-distro.tar) |
-| Internet traffic (OD pairs) | GÉANT | `OD pair` 529 × `time of day` 96 × `day` 112 | [TOTEM archive](https://totem.info.ucl.ac.be/dataset.html) |
 | Travel demand (OD pairs) | Xuhui, Shanghai | `OD pair` 289 × `time of day` 64 × `day` 14 | [Study](https://doi.org/10.1016/j.trc.2022.103737) |
 | Occupancy | Birmingham | `location` 30 × `time of day` 18 × `day` 77 | [UCI repository](https://doi.org/10.24432/C51K5Z) |
 | Travel demand | New York City taxi | `origin zone` 69 × `destination zone` 69 × `time slot` 3653 | [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
 | Travel demand | Montréal BIXI | `station` 587 × `day` 196 × `covariate` 19 | [BIXI trip history](https://bixi.com/en/open-data) · [Study design tensor](https://doi.org/10.1214/24-BA1428) |
-| Trajectory | Chengdu | `time interval` 588 × `link` 114 | [Survey, Table 11](https://mengyinglei.github.io/papers/LRTL4T_Survey.pdf) |
+| Trajectory | Chengdu | `time interval` 588 × `link` 114 | [Study](https://doi.org/10.1016/j.trc.2020.01.023) |
 
 For Montréal BIXI, the third dimension contains covariates used to model daily station demand.
 
