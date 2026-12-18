@@ -126,8 +126,8 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | Paper | Venue | Year | Code |
 | -------- | :--------: | -------- | :--------: |
 | [A nonconvex low-rank tensor completion model for spatiotemporal traffic data imputation](https://doi.org/10.1016/j.trc.2020.102673) | Transportation Research Part C | 2020 | [GitHub](https://github.com/xinychen/transdim) |
-| [Spatio-Temporal Constraint-Based Low Rank Matrix Completion Approaches for Road Traffic Networks](https://doi.org/10.1109/TITS.2021.3124613) | IEEE TITS | 2022 | |
 | [Low-Rank Autoregressive Tensor Completion for Spatiotemporal Traffic Data Imputation](https://doi.org/10.1109/TITS.2021.3113608) | IEEE TITS | 2022 | [GitHub](https://github.com/xinychen/transdim) |
+| [Spatio-Temporal Constraint-Based Low Rank Matrix Completion Approaches for Road Traffic Networks](https://doi.org/10.1109/TITS.2021.3124613) | IEEE TITS | 2022 | |
 | [Low-Rank Tensor Completion With 3-D Spatiotemporal Transform for Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3422214) | IEEE TITS | 2024 | |
 | [Nonnegative low-rank tensor completion method for spatiotemporal traffic data](https://doi.org/10.1007/s11042-023-15511-w) | Multimedia Tools and Applications | 2024 | |
 | [Convolutional Low-Rank Tensor Representation for Structural Missing Traffic Data Imputation](https://doi.org/10.1109/TITS.2024.3430039) | IEEE TITS | 2024 | |
@@ -354,7 +354,15 @@ Dimensions describe the study-specific examples summarized in Table 11 of the su
 | Occupancy | Birmingham | `location` 30 × `time of day` 18 × `day` 77 | [UCI repository](https://doi.org/10.24432/C51K5Z) |
 | Travel demand | New York City taxi | `origin zone` 69 × `destination zone` 69 × `time slot` 3653 | [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) |
 | Travel demand | Montréal BIXI | `station` 587 × `day` 196 × `covariate` 19 | [BIXI trip history](https://bixi.com/en/open-data) · [Study design tensor](https://doi.org/10.1214/24-BA1428) |
-| Trajectory | Chengdu | `time interval` 588 × `link` 114 | [Study](https://doi.org/10.1016/j.trc.2020.01.023) |
+| Trajectory | Chengdu (DiDi) | `time interval` 588 × `link` 114 | [Study](https://doi.org/10.1016/j.trc.2020.01.023), [GitHub mirror](https://github.com/Whale2021/Dataset/tree/main/didi) |
+| Trajectory | T-Drive, Beijing | 10,357 taxis; ~15 million GPS points | [Dataset](https://www.microsoft.com/en-us/research/publication/t-drive-trajectory-data-sample/) |
+| Trajectory | Porto, Portugal | 442 taxis; 1,710,671 trips | [Dataset](https://archive.ics.uci.edu/dataset/339/) |
+| Trajectory | GeoLife | 182 users; 17,621 trajectories | [Dataset](https://www.microsoft.com/en-us/download/details.aspx?id=52367) |
+| Trajectory | NGSIM, USA | 4 study sites; 10 Hz | [Dataset](https://data.transportation.gov/Automobiles/Next-Generation-Simulation-NGSIM-Vehicle-Trajector/8ect-6jqj/about_data) |
+| Trajectory | highD, Germany | 110,500 vehicles; 25 Hz | [Dataset](https://levelxdata.com/highd-dataset/) |
+| Trajectory | pNEUMA, Athens | >500,000 vehicle trajectories | [Dataset](https://open-traffic.epfl.ch/) |
+| Trajectory | inD, Germany | ~13,500 road users | [Dataset](https://levelxdata.com/ind-dataset/) |
+| Trajectory | rounD, Germany | ~13,740 road users | [Dataset](https://levelxdata.com/round-dataset/) |
 
 For Montréal BIXI, the third dimension contains covariates used to model daily station demand.
 
