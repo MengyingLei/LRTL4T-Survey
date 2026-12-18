@@ -208,7 +208,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 <img src="./image/Tasks.png" width="60%">
 </p>
 
-<details>
+</details>
 
 ### Imputation
 
