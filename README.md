@@ -62,6 +62,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | Lap, var, cov | Graph Laplacian, variation or smoothness, covariance/kernel structure |
 
 ## Deterministic LRTL
+
 <details>
 <summary>Deterministic low-rank tensor learning methods</summary>
 
@@ -162,6 +163,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 ## Bayesian Probabilistic LRTL
 ### Bayesian Probabilistic Factorization
+
 <details>
 <summary>Bayesian probabilistic factorization</summary>
 
@@ -198,6 +200,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [A Bayesian tensor ring decomposition model with automatic rank determination for spatiotemporal traffic data imputation](https://doi.org/10.1016/j.apm.2024.115654) | Applied Mathematical Modelling | 2025 | |
 
 ## LRTL for Transportation Tasks
+
 <details>
 <summary>Transportation tasks in low-rank tensor learning</summary>
 
@@ -205,7 +208,10 @@ A study can appear under its method, task, and constraints. Journal entries use 
 <img src="./image/Tasks.png" width="60%">
 </p>
 
+<details>
+
 ### Imputation
+
 <details>
 <summary>Illustration of traffic data imputation</summary>
 
@@ -253,6 +259,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Generalized Least Squares Kernelized Tensor Factorization](https://doi.org/10.1016/j.patcog.2026.114342) | Pattern Recognition | 2026 | CP | [GitHub](https://github.com/MengyingLei/GLSKF) |
 
 ### Extrapolation
+
 <details>
 <summary>Illustration of traffic data extrapolation</summary>
 
@@ -269,6 +276,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Correlating sparse sensing for large-scale traffic speed estimation: A Laplacian-enhanced low-rank tensor kriging approach](https://doi.org/10.1016/j.trc.2023.104190) | Transportation Research Part C | 2023 | Schatten-p | [GitHub](https://github.com/tongnie/tensor4kriging) |
 
 ### Prediction
+
 <details>
 <summary>Illustration of traffic data prediction</summary>
 
@@ -302,6 +310,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 
 ## Spatiotemporal Constraints
 ### Spatial Constraints
+
 <details>
 <summary>Spatial constraints in low-rank tensor learning</summary>
 
@@ -333,6 +342,7 @@ A study can appear under its method, task, and constraints. Journal entries use 
 | [Generalized Least Squares Kernelized Tensor Factorization](https://doi.org/10.1016/j.patcog.2026.114342) | Pattern Recognition | 2026 | 𝓡<sub>cov</sub> | [GitHub](https://github.com/MengyingLei/GLSKF) |
 
 ### Temporal Constraints
+
 <details>
 <summary>Temporal constraints in low-rank tensor learning</summary>
 
